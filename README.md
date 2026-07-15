@@ -1,5 +1,5 @@
 # 💫 About Me:
-CSE student | Web Developer 🚀<br>Learning full-stack development & building real-world projects<br>Skilled in C++, JavaScript, Next.js<br>Always curious to learn & improve 💡
+CSE student | Web Developer 🚀<br>Learning full-stack(MERN) development & building real-world projects<br>Skilled in C++, JavaScript, Next.js<br>Always curious to learn & improve 💡
 
 
 ## 🌐 Socials:
