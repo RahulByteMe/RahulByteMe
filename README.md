@@ -72,7 +72,7 @@ I'm a CSE student building real-world stuff with the MERN stack — always half-
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=RahulByteMe&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
 ![](https://streak-stats.demolab.com/?user=RahulByteMe&theme=dark&hide_border=false)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=RahulByteMe&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
