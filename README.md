@@ -6,7 +6,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rahul Yadav",
-  "description": "CSE Student | MERN Stack Developer | Full-Stack Explorer",
+  "description": "IT Student | MERN Stack Developer | Full-Stack Explorer",
   "url": "https://github.com/RahulByteMe",
   "sameAs": [
     "https://www.linkedin.com/in/rahul-yadav-b875182b3",
@@ -43,7 +43,7 @@ Welcome to my corner of the **stack** — pun very much intended.
   SSBkZWJ1ZyB3aXRoIGNvbnNvbGUubG9ncyBhbmQgSSdtIG5vdCBhc2hhbWVkLg==
 -->
 
-I'm a CSE student building real-world stuff with the MERN stack — always half-way through a new tutorial and three tabs deep in Stack Overflow. If you like clean commits, curious rabbit holes, or arguing about tabs vs spaces, you're in the right place.
+I'm a IT student building real-world stuff with the MERN stack — always half-way through a new tutorial and three tabs deep in Stack Overflow. If you like clean commits, curious rabbit holes, or arguing about tabs vs spaces, you're in the right place.
 
 ---
 
