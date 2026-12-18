@@ -36,14 +36,14 @@
 
 # 👋 Hey, I'm Rahul Yadav!
 
-Welcome to my corner of the **stack** — pun very much intended.
+> **I don’t just write code — I turn ideas into working full-stack systems.**
 <!--
   🕵️ PSSST! You found the first secret!
   Reward, base64 encoded:
   SSBkZWJ1ZyB3aXRoIGNvbnNvbGUubG9ncyBhbmQgSSdtIG5vdCBhc2hhbWVkLg==
 -->
 
-I'm a IT student building real-world stuff with the MERN stack — always half-way through a new tutorial and three tabs deep in Stack Overflow. If you like clean commits, curious rabbit holes, or arguing about tabs vs spaces, you're in the right place.
+I'm an IT student and full-stack developer focused on real-world products with the MERN stack. My work spans route optimization, payment orchestration, secure authentication, and AI-assisted experiences — built with an emphasis on clean architecture, measurable outcomes, and end-to-end ownership.
 
 ---
 
