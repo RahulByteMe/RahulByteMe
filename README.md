@@ -77,7 +77,7 @@ I'm a IT student building real-world stuff with the MERN stack — always half-w
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=RahulByteMe&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 <div align="center" style="margin-bottom: 20px;">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RahulByteMe&theme=react-dark&hide_border=true&area=true&height=350&width=1200" alt="Activity Graph" style="width: 100%; max-width: 1200px; height: auto;"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RahulByteMe&theme=react-dark&hide_border=true&area=true&height=350&width=1200" alt="Activity Graph" style="width: 100%; max-width: 1200px; height: auto;"/>
 </div>
 
 ### ✍️ Random Dev Quote
